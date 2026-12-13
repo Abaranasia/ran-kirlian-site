@@ -1,7 +1,3 @@
-minimumReleaseAgeExclude:
-  - '@astrojs/sitemap@3.7.8'
-  - '@astrojs/vite-plugin-astro@0.1.6'
-  - astro@7.5.1
 # Security overrides for transitive dependencies flagged by `pnpm audit`.
 # Each entry only rewrites the vulnerable range, so unaffected versions stay untouched.
 overrides:
